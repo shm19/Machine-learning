@@ -1,0 +1,21 @@
+# Virtual environments (per-project, regenerate with `python -m venv .venv && pip install -r requirements.txt`)
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Large model artifact (139MB, regenerate by re-running insurance/main.ipynb)
+insurance/my_california_housing_model.pkl
+
+# Editors
+.vscode/
+.idea/
